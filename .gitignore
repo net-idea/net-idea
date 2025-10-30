@@ -20,6 +20,10 @@ composer.phar
 !/public/bundles/.gitignore
 /var/*
 !/var/.gitignore
+/var/cache
+!/var/cache/.gitignore
+/var/log
+!/var/log/.gitignore
 /vendor/*
 !/vendor/.gitignore
 ###< symfony/framework-bundle ###
