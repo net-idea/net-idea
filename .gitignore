@@ -60,3 +60,7 @@ yarn-error.log
 adminer.php
 adminer.css
 adminer*.*
+
+###> phpstan/phpstan ###
+phpstan.neon
+###< phpstan/phpstan ###
